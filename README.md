@@ -22,21 +22,23 @@ This repository is the **Next.js client**. It also hosts Better Auth, which issu
 
 ## Links
 
-| | |
-| --- | --- |
-| Live website | https://wedplan-client-seven-eosin.vercel.app/ |
-| Live API | https://wedplan-server-woad.vercel.app/ |
+|                   |                                                 |
+| ----------------- | ----------------------------------------------- |
+| Live website      | https://wedplan-client-seven-eosin.vercel.app/  |
+| Live API          | https://wedplan-server-woad.vercel.app/         |
 | Client repository | https://github.com/your-username/wedplan-client |
 | Server repository | https://github.com/your-username/wedplan-server |
 
 ## Important features
 
 **Public**
+
 - Animated home page with featured services, category explorer, "Why WedPlan" and "How it works" sections
 - Browse Services with search by name, category and location filters, price sorting (ascending / descending), pagination, and loading / empty states
 - Private service details with an image gallery, vendor information and a booking form
 
 **Authentication & security**
+
 - Better Auth with email/password and Google sign-in
 - Role selection (Customer or Vendor) at sign-up; password rules (6+ characters, one uppercase, one lowercase)
 - Admin accounts cannot be created through registration
@@ -44,34 +46,38 @@ This repository is the **Next.js client**. It also hosts Better Auth, which issu
 - Blocked users lose access to protected features
 
 **Customer dashboard**
+
 - Overview statistics, full booking history, booking details, and cancellation of pending requests
 
 **Vendor dashboard**
+
 - Overview statistics, add / edit / delete services with image upload, availability toggle, approval status
 - Booking requests with one-time accept / reject
 - Subscription page with Free and Premium plans, Stripe Checkout upgrade, cancellation and payment history
 
 **Admin dashboard**
+
 - Platform statistics, user management (search, role filter, details, block / unblock)
 - Service moderation (approve, reject, change status, delete) and a read-only transactions table
 
 **Quality**
+
 - Fully responsive on desktop, tablet and mobile
 - Toast notifications, skeleton loaders, error and empty states, accessible forms
 - Motion animations with `prefers-reduced-motion` support
 
 ## Technology stack
 
-| Layer | Technology |
-| --- | --- |
-| Framework | Next.js (App Router), React, TypeScript |
-| Styling | Tailwind CSS v4, ShadCN-style components, Lucide icons |
-| Animation | Motion (Framer Motion) |
-| Authentication | Better Auth with the JWT plugin |
-| Database | MongoDB (Better Auth collections) |
-| Payments | Stripe Checkout (test mode) |
-| Image hosting | ImgBB (uploaded through a server route) |
-| Notifications | Sonner |
+| Layer          | Technology                                             |
+| -------------- | ------------------------------------------------------ |
+| Framework      | Next.js (App Router), React, TypeScript                |
+| Styling        | Tailwind CSS v4, ShadCN-style components, Lucide icons |
+| Animation      | Motion (Framer Motion)                                 |
+| Authentication | Better Auth with the JWT plugin                        |
+| Database       | MongoDB (Better Auth collections)                      |
+| Payments       | Stripe Checkout (test mode)                            |
+| Image hosting  | ImgBB (uploaded through a server route)                |
+| Notifications  | Sonner                                                 |
 
 ## Project structure
 
@@ -90,6 +96,7 @@ lib/                   auth config, API client, types, utilities
 ## Getting started
 
 ### Prerequisites
+
 - Node.js 20 or newer
 - A MongoDB Atlas database
 - Google OAuth credentials and an ImgBB API key
@@ -111,31 +118,32 @@ The app runs at **http://localhost:3000**.
 
 Create `.env.local` from `.env.example`:
 
-| Variable | Description |
-| --- | --- |
-| `BETTER_AUTH_SECRET` | Long random string (`openssl rand -base64 32`) |
-| `BETTER_AUTH_URL` | Public URL of this app, e.g. `http://localhost:3000` |
-| `NEXT_PUBLIC_APP_URL` | Same public URL, used for metadata |
-| `NEXT_PUBLIC_API_URL` | Public URL of the Express API, e.g. `http://localhost:5000` |
-| `MONGODB_URI` | MongoDB connection string (same database as the server) |
-| `MONGODB_DB` | Database name, e.g. `wedplan` |
-| `GOOGLE_CLIENT_ID` | Google OAuth client ID |
-| `GOOGLE_CLIENT_SECRET` | Google OAuth client secret |
-| `IMGBB_API_KEY` | ImgBB API key (server-side only, never exposed to the browser) |
+| Variable               | Description                                                    |
+| ---------------------- | -------------------------------------------------------------- |
+| `BETTER_AUTH_SECRET`   | Long random string (`openssl rand -base64 32`)                 |
+| `BETTER_AUTH_URL`      | Public URL of this app, e.g. `http://localhost:3000`           |
+| `NEXT_PUBLIC_APP_URL`  | Same public URL, used for metadata                             |
+| `NEXT_PUBLIC_API_URL`  | Public URL of the Express API, e.g. `http://localhost:5000`    |
+| `MONGODB_URI`          | MongoDB connection string (same database as the server)        |
+| `MONGODB_DB`           | Database name, e.g. `wedplan`                                  |
+| `GOOGLE_CLIENT_ID`     | Google OAuth client ID                                         |
+| `GOOGLE_CLIENT_SECRET` | Google OAuth client secret                                     |
+| `IMGBB_API_KEY`        | ImgBB API key (server-side only, never exposed to the browser) |
 
 Only the two `NEXT_PUBLIC_` values are exposed to the browser, and they are plain URLs. All secrets stay on the server.
 
 **Google OAuth setup**
+
 - Authorised JavaScript origin: `http://localhost:3000` and your live client URL
 - Authorised redirect URI: `{BETTER_AUTH_URL}/api/auth/callback/google`
 
 ### Scripts
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the development server |
-| `npm run build` | Create a production build |
-| `npm run start` | Run the production build |
+| Command             | Description                                        |
+| ------------------- | -------------------------------------------------- |
+| `npm run dev`       | Start the development server                       |
+| `npm run build`     | Create a production build                          |
+| `npm run start`     | Run the production build                           |
 | `npm run typecheck` | Run the TypeScript compiler without emitting files |
 
 ## How authentication works
@@ -157,10 +165,10 @@ Only the two `NEXT_PUBLIC_` values are exposed to the browser, and they are plai
 
 Seeded demo data for evaluation (created by the server's `npm run seed`):
 
-| Role | Email | Password |
-| --- | --- | --- |
-| Admin | `admin@wedplan.com` | `Admin123` |
-| Vendor | `vendor@wedplan.com` | `Vendor123` |
+| Role     | Email                  | Password      |
+| -------- | ---------------------- | ------------- |
+| Admin    | `admin@wedplan.com`    | `Admin123`    |
+| Vendor   | `vendor@wedplan.com`   | `Vendor123`   |
 | Customer | `customer@wedplan.com` | `Customer123` |
 
 Stripe runs in **test mode**. Pay with card `4242 4242 4242 4242`, any future expiry date and any CVC.
