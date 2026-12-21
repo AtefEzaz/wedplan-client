@@ -4,7 +4,7 @@
 
 **A role-based wedding planning platform where couples discover trusted vendors, send booking requests, and track every reply in one place.**
 
-[**Live Site**](https://wedplan-client-seven-eosin.vercel.app/) · [**Server API**](https://wedplan-server-woad.vercel.app/) · [Server Repository](https://github.com/your-username/wedplan-server)
+[**Live Site**](https://wedplan-client-seven-eosin.vercel.app/) · [**Server API**](https://wedplan-server-woad.vercel.app/) · [Server Repository](https://github.com/AtefEzaz/wedplan-server)
 
 </div>
 
@@ -18,16 +18,16 @@ WedPlan connects **customers**, **vendors** and **admins** on one platform.
 - **Vendors** create a profile, publish services, accept or reject booking requests, and upgrade to a **Premium** subscription for unlimited listings.
 - **Admins** moderate users and services and monitor every platform transaction.
 
-This repository is the **Next.js client**. It also hosts Better Auth, which issues the JWT that the [Express API](https://github.com/your-username/wedplan-server) verifies.
+This repository is the **Next.js client**. It also hosts Better Auth, which issues the JWT that the [Express API](https://github.com/AtefEzaz/wedplan-server) verifies.
 
 ## Links
 
-|                   |                                                 |
-| ----------------- | ----------------------------------------------- |
-| Live website      | https://wedplan-client-seven-eosin.vercel.app/  |
-| Live API          | https://wedplan-server-woad.vercel.app/         |
-| Client repository | https://github.com/your-username/wedplan-client |
-| Server repository | https://github.com/your-username/wedplan-server |
+|                   |                                                |
+| ----------------- | ---------------------------------------------- |
+| Live website      | https://wedplan-client-seven-eosin.vercel.app/ |
+| Live API          | https://wedplan-server-woad.vercel.app/        |
+| Client repository | https://github.com/AtefEzaz/wedplan-client     |
+| Server repository | https://github.com/AtefEzaz/wedplan-server     |
 
 ## Important features
 
@@ -100,7 +100,7 @@ lib/                   auth config, API client, types, utilities
 - Node.js 20 or newer
 - A MongoDB Atlas database
 - Google OAuth credentials and an ImgBB API key
-- The [WedPlan server](https://github.com/your-username/wedplan-server) running locally
+- The [WedPlan server](https://github.com/AtefEzaz/wedplan-server) running locally
 
 ### Installation
 
