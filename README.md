@@ -4,7 +4,7 @@
 
 **A role-based wedding planning platform where couples discover trusted vendors, send booking requests, and track every reply in one place.**
 
-[**Live Site**](https://wedplan-client-seven-eosin.vercel.app/) · [**Server API**](https://wedplan-server-woad.vercel.app/) · [Server Repository](https://github.com/AtefEzaz/wedplan-server)
+[**Live Site**](https://wedplan-client-seven-eosin.vercel.app/) · [**Server API**](https://wedplan-server-woad.vercel.app/) · [**Server Repository**](https://github.com/AtefEzaz/wedplan-server)
 
 </div>
 
