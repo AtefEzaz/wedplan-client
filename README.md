@@ -163,13 +163,11 @@ Only the two `NEXT_PUBLIC_` values are exposed to the browser, and they are plai
 
 ## Demo accounts
 
-Seeded demo data for evaluation (created by the server's `npm run seed`):
 
 | Role     | Email                  | Password      |
 | -------- | ---------------------- | ------------- |
 | Admin    | `admin@wedplan.com`    | `Admin123`    |
-| Vendor   | `vendor@wedplan.com`   | `Vendor123`   |
-| Customer | `customer@wedplan.com` | `Customer123` |
+
 
 Stripe runs in **test mode**. Pay with card `4242 4242 4242 4242`, any future expiry date and any CVC.
 
